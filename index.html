@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>King Qwami</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Animated background canvas -->
+    <canvas class="bg-canvas" id="bgCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><button id="muteBtn" class="mute-btn" title="Toggle sound">🔊</button></li>
+        </ul>
+    </nav>
+
+    <!-- Main content -->
+    <div class="container">
+        <!-- Home/Hero Section -->
+        <section id="home">
+            <h1 class="hero-title">
+                <span class="pixel-char"></span>
+                ETORNAM AKPAGLOH
+                <span class="pixel-char"></span>
+            </h1>
+            <p style="font-size: 1.5rem; margin-top: 1rem;">Full Stack Developer | Building Secure Applications</p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>▶ ABOUT ME</h2>
+            <p>
+                Hi, I'm Etornam — a full stack developer who builds applications with security baked in from the ground up.
+            </p>
+            <p>
+                I specialize in full stack development using Python, React, and modern cloud technologies.
+                Whether I'm designing RESTful APIs, crafting responsive user interfaces, or implementing authentication systems,I approach every project with a security-first mindset.
+                My CompTIA Security+ certification and hands-on experience with cryptography and threat detection ensure that security isn't an afterthought — it's built into the foundation.
+            </p>
+            <p>
+                What drives me?
+            </p>
+            <p>
+                The challenge of translating complex problems into elegant, secure solutions. 
+                I've won hackathons by building AI-powered tools and collaborated remotely with diverse teams to deliver impactful results.
+            </p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>▶ PROJECTS</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Project One</h3>
+                    <p>A brief description of your first project. Explain what technologies you used and what problem it solves.</p>
+                    <a href="#" class="project-link">VIEW PROJECT →</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Project Two</h3>
+                    <p>A brief description of your second project. Highlight the key features and your role in the project.</p>
+                    <a href="#" class="project-link">VIEW PROJECT →</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Project Three</h3>
+                    <p>A brief description of your third project. Share what you learned and what makes it special.</p>
+                    <a href="#" class="project-link">VIEW PROJECT →</a>
+                </div>
+
+                <!-- Add more project cards as needed -->
+                <div class="project-card">
+                    <h3>Add New Project</h3>
+                    <p>Simply copy and paste the project-card div to add more projects to your portfolio!</p>
+                    <a href="#" class="project-link">VIEW PROJECT →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>▶ CONTACT ME</h2>
+            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem;">
+                Let's connect! 
+            </p>
+            <div class="contact-links">
+                <a href="mailto:etornamakpagloh@gmail.com" class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                    <span>EMAIL</span>
+                </a>
+                <a href="https://www.linkedin.com/in/etornamakpagloh/" target="_blank" class="contact-icon">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LINKEDIN</span>
+                </a>
+                <a href="https://www.instagram.com/mr_qwami/" target="_blank" class="contact-icon">
+                    <i class="fab fa-instagram"></i>
+                    <span>INSTAGRAM</span>
+                </a>
+                <a href="https://github.com/Wezzie23" target="_blank" class="contact-icon">
+                    <i class="fab fa-github"></i>
+                    <span>GITHUB</span>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 King Qwami </p>
+    </footer>
+
+    <!-- JavaScript for animated background -->
+    <script src="script.js"></script>
+    <!-- JavaScript for sound effects -->
+    <script src="sound.js"></script>
+</body>
+</html>

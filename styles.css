@@ -1,0 +1,328 @@
+  * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #000;
+            color: #fff;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animated dotted background */
+        .bg-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            padding: 1rem 2rem;
+            z-index: 100;
+            border-bottom: 2px solid #fff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            padding: 0.5rem 1rem;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        nav a:hover {
+            border: 2px solid #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 0 #666;
+        }
+
+        nav a:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 0 #666;
+        }
+
+         .mute-btn {
+            background: none;
+            border: 2px solid #fff;
+            color: #fff;
+            font-size: 1.2rem;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            font-family: 'Courier New', monospace;
+            transition: all 0.3s ease;
+        }
+
+        .mute-btn:hover {
+            background: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 0 #666;
+        }
+
+        .mute-btn:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 0 #666;
+        }
+
+        .mute-btn.muted {
+            opacity: 0.5;
+        }
+
+
+        /* Main container */
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 6rem 2rem 2rem;
+        }
+
+        /* Section styling */
+        section {
+            margin: 4rem 0;
+            padding: 2rem;
+            border: 3px solid #fff;
+            background: rgba(0, 0, 0, 0.8);
+            min-height: 300px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            text-shadow: 3px 3px 0 #666;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #fff;
+            padding-bottom: 0.5rem;
+            text-shadow: 2px 2px 0 #666;
+        }
+
+        p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        /* Hero section */
+        #home {
+            text-align: center;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-title {
+            font-size: 4rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            margin: 0.5rem;
+            background: #000;
+            color: #fff;
+            border: 3px solid #fff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-family: 'Courier New', monospace;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .btn:hover {
+            background: #fff;
+            color: #000;
+            transform: translateY(-4px);
+            box-shadow: 0 6px 0 #666;
+        }
+
+        .btn:active {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 0 #666;
+        }
+
+        /* Contact links */
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .contact-icon {
+            width: 120px;
+            height: 120px;
+            border: 3px solid #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: #fff;
+            transition: all 0.3s ease;
+            background: #000;
+        }
+
+        .contact-icon:hover {
+            background: #fff;
+            color: #000;
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .contact-icon:active {
+            transform: scale(1.05) rotate(3deg);
+        }
+
+        .contact-icon i {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-icon span {
+            font-size: 0.9rem;
+            font-family: 'Courier New', monospace;
+        }
+
+        /* Projects grid */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            border: 3px solid #fff;
+            padding: 1.5rem;
+            background: #000;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 0 #666;
+            background: #111;
+        }
+
+        .project-card:active {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 0 #666;
+        }
+
+        .project-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #fff;
+            padding-bottom: 0.5rem;
+        }
+
+        .project-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            border: 2px solid #fff;
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .project-link:hover {
+            background: #fff;
+            color: #000;
+        }
+
+        /* Pixel character decoration */
+        .pixel-char {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background: #fff;
+            margin: 0 0.5rem;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+
+            nav a {
+                font-size: 1rem;
+                padding: 0.4rem 0.8rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-icon {
+                width: 100px;
+                height: 100px;
+            }
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 2px solid #fff;
+            margin-top: 4rem;
+            position: relative;
+            z-index: 1;
+        }
