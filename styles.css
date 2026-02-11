@@ -63,31 +63,7 @@
             box-shadow: 0 2px 0 #666;
         }
 
-         .mute-btn {
-            background: none;
-            border: 2px solid #fff;
-            color: #fff;
-            font-size: 1.2rem;
-            padding: 0.5rem 1rem;
-            cursor: pointer;
-            font-family: 'Courier New', monospace;
-            transition: all 0.3s ease;
-        }
-
-        .mute-btn:hover {
-            background: #fff;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 0 #666;
-        }
-
-        .mute-btn:active {
-            transform: translateY(0);
-            box-shadow: 0 2px 0 #666;
-        }
-
-        .mute-btn.muted {
-            opacity: 0.5;
-        }
+         
 
 
         /* Main container */
