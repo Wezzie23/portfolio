@@ -1,127 +1,353 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>King Qwami</title>
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Etornam Akpagloh — Developer & Security Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
 </head>
-
 <body>
-    <!-- Animated background canvas -->
-    <canvas class="bg-canvas" id="bgCanvas"></canvas>
 
-    <!-- Navigation -->
-    <nav>
-        <ul>
-            <li><a href="#home">HOME</a></li>
-            <li><a href="#about">ABOUT</a></li>
-            <li><a href="#projects">PROJECTS</a></li>
-            <li><a href="#contact">CONTACT</a></li>
-           
-        </ul>
-    </nav>
+<!-- Custom cursor -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
 
-    <!-- Main content -->
-    <div class="container">
-        <!-- Home/Hero Section -->
-        <section id="home">
-            <h1 class="hero-title">
-                <span class="pixel-char"></span>
-                ETORNAM AKPAGLOH
-                <span class="pixel-char"></span>
-            </h1>
-            <p style="font-size: 1.5rem; margin-top: 1rem;">Full Stack Developer | Building Secure Applications</p>
-        </section>
+<!-- Navigation -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo"><span>EA</span> / akpagloh</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="mailto:etornamakpagloh@gmail.com" class="nav-cta">Hire me</a></li>
+  </ul>
+</nav>
 
-        <!-- About Section -->
-        <section id="about">
-            <h2>▶ ABOUT ME</h2>
-            <p>
-                Hi, I'm Etornam — a full stack developer who builds applications with security baked in from the ground up.
-            </p>
-            <p>
-                I specialize in full stack development using Python, React, and modern cloud technologies.
-                Whether I'm designing RESTful APIs, crafting responsive user interfaces, or implementing authentication systems,I approach every project with a security-first mindset.
-                My CompTIA Security+ certification and hands-on experience with cryptography and threat detection ensure that security isn't an afterthought — it's built into the foundation.
-            </p>
-            <p>
-                What drives me?
-            </p>
-            <p>
-                The challenge of translating complex problems into elegant, secure solutions. 
-                I've won hackathons by building AI-powered tools and collaborated remotely with diverse teams to deliver impactful results.
-            </p>
-        </section>
+<!-- ── HERO ── -->
+<section id="home">
+  <div class="hero-orb"></div>
+  <div class="hero-grid-line"></div>
 
-        <!-- Projects Section -->
-        <section id="projects">
-            <h2>▶ PROJECTS</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>PhishGuard – Rule-Based Phishing Detection Tool</h3>
-                    <p>A Python-based phishing detection tool that analyzes URLs using rule-based logic and pattern matching to identify potentially malicious links.</p>
-                    <a href="https://github.com/Wezzie23/phishguard.git" class="project-link">VIEW PROJECT →</a>
-                </div>
+  <p class="hero-eyebrow">Available for opportunities · London, UK</p>
+  <h1 class="hero-name">
+    Etornam<br>
+    <em>Akpagloh</em>
+  </h1>
+  <p class="hero-descriptor">
+    Full-stack developer &amp; security engineer building applications where clean architecture meets a security-first mindset. MSc Cybersecurity · CompTIA Security+
+  </p>
+  <div class="hero-actions">
+    <a href="#projects" class="btn-primary">View my work ↓</a>
+    <a href="mailto:etornamakpagloh@gmail.com" class="btn-secondary">Get in touch</a>
+  </div>
+  <div class="hero-scroll-indicator">
+    <span class="scroll-line"></span>
+    scroll
+  </div>
+</section>
 
-                <div class="project-card">
-                    <h3>Password Strength Checker</h3>
-                    <p>A Python-based tool that evaluates password strength based on complexity criteria such as length, character variety, and entropy.</p>
-                    <a href="https://github.com/Wezzie23/password-strength-checker.git" class="project-link">VIEW PROJECT →</a>
-                </div>
+<div class="section-divider"></div>
 
-                <div class="project-card">
-                    <h3>Project Three</h3>
-                    <p>A brief description of your third project. Share what you learned and what makes it special.</p>
-                    <a href="#" class="project-link">VIEW PROJECT →</a>
-                </div>
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="section-inner">
+    <p class="section-label reveal">About</p>
+    <h2 class="section-title reveal reveal-delay-1">
+      Security isn't an<br>
+      <em>afterthought</em>
+    </h2>
 
-                <!-- Add more project cards as needed -->
-                <div class="project-card">
-                    <h3>Add New Project</h3>
-                    <p>Simply copy and paste the project-card div to add more projects to your portfolio!</p>
-                    <a href="#" class="project-link">VIEW PROJECT →</a>
-                </div>
-            </div>
-        </section>
+    <div class="about-grid">
+      <div class="about-text reveal reveal-delay-2">
+        <p>
+          Hi, I'm Etornam — a developer who approaches every build with a <strong>security-first mindset</strong>. Whether I'm designing RESTful APIs in Spring Boot, crafting responsive interfaces in React, or implementing authentication systems, security is woven into the foundation.
+        </p>
+        <p>
+          My MSc in Cybersecurity &amp; Human Factors gives me an unusual perspective: I understand both the technical vulnerabilities and the human behaviours that create them. This combination is what sets my work apart.
+        </p>
+        <p>
+          I've won competitive programming challenges including the <strong>JP Morgan Engineering Challenge</strong>, and I build tools across the full stack — from Android apps in Kotlin to Python security libraries to cloud-deployed microservices.
+        </p>
 
-        <!-- Contact Section -->
-        <section id="contact">
-            <h2>▶ CONTACT ME</h2>
-            <p style="text-align: center; font-size: 1.2rem; margin-bottom: 2rem;">
-                Let's connect! 
-            </p>
-            <div class="contact-links">
-                <a href="mailto:etornamakpagloh@gmail.com" class="contact-icon">
-                    <i class="fas fa-envelope"></i>
-                    <span>EMAIL</span>
-                </a>
-                <a href="https://www.linkedin.com/in/etornamakpagloh/" target="_blank" class="contact-icon">
-                    <i class="fab fa-linkedin"></i>
-                    <span>LINKEDIN</span>
-                </a>
-                <a href="https://www.instagram.com/mr_qwami/" target="_blank" class="contact-icon">
-                    <i class="fab fa-instagram"></i>
-                    <span>INSTAGRAM</span>
-                </a>
-                <a href="https://github.com/Wezzie23" target="_blank" class="contact-icon">
-                    <i class="fab fa-github"></i>
-                    <span>GITHUB</span>
-                </a>
-            </div>
-        </section>
+        <div class="cert-row">
+          <div class="cert-item">
+            <span class="cert-dot"></span>
+            MSc Cybersecurity &amp; Human Factors
+          </div>
+          <div class="cert-item">
+            <span class="cert-dot"></span>
+            CompTIA Security+ Certified
+          </div>
+          <div class="cert-item">
+            <span class="cert-dot"></span>
+            JP Morgan Engineering Challenge — Winner
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-3">
+        <div class="about-stats">
+          <div class="stat-cell">
+            <div class="stat-number">3+</div>
+            <div class="stat-label">Years building</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Languages</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-number">10+</div>
+            <div class="stat-label">Portfolio projects</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-number">2</div>
+            <div class="stat-label">Security certifications</div>
+          </div>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2025 King Qwami </p>
-    </footer>
+<div class="section-divider"></div>
 
-    <!-- JavaScript for animated background -->
-    <script src="script.js"></script>
-    <!-- JavaScript for sound effects -->
-    <script src="sound.js"></script>
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="section-inner">
+    <p class="section-label reveal">Stack</p>
+    <h2 class="section-title reveal reveal-delay-1">
+      Tools I <em>think in</em>
+    </h2>
+
+    <div class="skills-grid reveal reveal-delay-2">
+      <div class="skill-group">
+        <p class="skill-group-title">Backend</p>
+        <div class="skill-tags">
+          <span class="skill-tag highlight">Java</span>
+          <span class="skill-tag highlight">Spring Boot</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">REST APIs</span>
+          <span class="skill-tag">JPA / Hibernate</span>
+          <span class="skill-tag">Kafka</span>
+          <span class="skill-tag">Redis</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">JWT / OAuth</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <p class="skill-group-title">Frontend &amp; Mobile</p>
+        <div class="skill-tags">
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Angular</span>
+          <span class="skill-tag highlight">Kotlin</span>
+          <span class="skill-tag">Android (Jetpack)</span>
+          <span class="skill-tag">HTML / CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Room DB</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <p class="skill-group-title">Security &amp; DevOps</p>
+        <div class="skill-tags">
+          <span class="skill-tag highlight">Security+</span>
+          <span class="skill-tag">Threat Detection</span>
+          <span class="skill-tag">Cryptography</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">CI/CD</span>
+          <span class="skill-tag">Git / GitHub</span>
+          <span class="skill-tag">Swagger</span>
+          <span class="skill-tag">TryHackMe</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ── PROJECTS ── -->
+<section id="projects">
+  <div class="section-inner">
+    <p class="section-label reveal">Work</p>
+    <h2 class="section-title reveal reveal-delay-1">Selected <em>projects</em></h2>
+
+    <div class="projects-list reveal reveal-delay-2">
+
+      <a href="https://github.com/Wezzie23/phishguard.git" target="_blank" class="project-item">
+        <div>
+          <p class="project-num">01</p>
+          <p class="project-status"><span class="project-status-dot"></span> Live</p>
+          <h3 class="project-name">PhishGuard</h3>
+          <p class="project-desc">A Python-based phishing detection engine that analyses URLs using rule-based logic and pattern matching to identify malicious links — with zero ML dependency for maximum auditability.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Security</span>
+            <span class="project-tag">Pattern Matching</span>
+            <span class="project-tag">CLI Tool</span>
+          </div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </a>
+
+      <a href="https://github.com/Wezzie23/password-strength-checker.git" target="_blank" class="project-item">
+        <div>
+          <p class="project-num">02</p>
+          <p class="project-status"><span class="project-status-dot"></span> Live</p>
+          <h3 class="project-name">Password Strength Checker</h3>
+          <p class="project-desc">Evaluates password strength through complexity analysis, entropy scoring, and character variety checks. Provides actionable feedback to guide users toward stronger credentials.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Entropy Analysis</span>
+            <span class="project-tag">Security UX</span>
+          </div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </a>
+
+      <a href="https://github.com/Wezzie23" target="_blank" class="project-item">
+        <div>
+          <p class="project-num">03</p>
+          <p class="project-status" style="color: var(--gold);"><span class="project-status-dot" style="background:var(--gold); animation:none;"></span> In progress</p>
+          <h3 class="project-name">Task Manager REST API</h3>
+          <p class="project-desc">A production-quality Spring Boot API with full CRUD operations, JPA/MySQL persistence, DTO architecture, Swagger documentation, and Mockito test coverage — built to enterprise standards.</p>
+          <div class="project-tags">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">Spring Boot</span>
+            <span class="project-tag">MySQL</span>
+            <span class="project-tag">Mockito</span>
+            <span class="project-tag">Swagger</span>
+            <span class="project-tag">Maven</span>
+          </div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </a>
+
+      <a href="https://github.com/Wezzie23" target="_blank" class="project-item">
+        <div>
+          <p class="project-num">04</p>
+          <p class="project-status" style="color: var(--gold);"><span class="project-status-dot" style="background:var(--gold); animation:none;"></span> In progress</p>
+          <h3 class="project-name">JWT Authentication Service</h3>
+          <p class="project-desc">A secure, stateless authentication microservice built with Spring Security and JWT. Features role-based access control, token refresh flows, and full integration test coverage.</p>
+          <div class="project-tags">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">Spring Security</span>
+            <span class="project-tag">JWT</span>
+            <span class="project-tag">RBAC</span>
+            <span class="project-tag">Microservices</span>
+          </div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </a>
+
+      <a href="https://github.com/Wezzie23" target="_blank" class="project-item">
+        <div>
+          <p class="project-num">05</p>
+          <p class="project-status" style="color: var(--blue);"><span class="project-status-dot" style="background:var(--blue); animation:none;"></span> Concept</p>
+          <h3 class="project-name">RoadSure Ghana</h3>
+          <p class="project-desc">A vehicle verification platform for the Ghanaian market, integrating DVLA &amp; ICUMS registry terminology with AI-generated risk narratives. Built with authentic domain grounding for real-world deployment.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">FastAPI</span>
+            <span class="project-tag">AI / LLM</span>
+            <span class="project-tag">Ghana Market</span>
+          </div>
+        </div>
+        <div class="project-arrow">↗</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="section-inner">
+    <p class="section-label reveal">Contact</p>
+    <h2 class="section-title reveal reveal-delay-1">
+      Let's build<br>
+      <em>something</em>
+    </h2>
+
+    <div class="contact-grid">
+      <div class="contact-left reveal reveal-delay-2">
+        <p>
+          I'm open to backend engineering roles, security-focused engineering positions, and interesting freelance collaborations. If what you're building sounds like it could use a security-minded developer — reach out.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:etornamakpagloh@gmail.com" class="contact-link">
+            <div class="contact-link-left">
+              <div class="contact-link-icon">✉</div>
+              <div>
+                <div class="contact-link-text">Email</div>
+                <div class="contact-link-sub">etornamakpagloh@gmail.com</div>
+              </div>
+            </div>
+            <span class="contact-link-arrow">→</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/etornamakpagloh/" target="_blank" class="contact-link">
+            <div class="contact-link-left">
+              <div class="contact-link-icon">in</div>
+              <div>
+                <div class="contact-link-text">LinkedIn</div>
+                <div class="contact-link-sub">etornamakpagloh</div>
+              </div>
+            </div>
+            <span class="contact-link-arrow">→</span>
+          </a>
+
+          <a href="https://github.com/Wezzie23" target="_blank" class="contact-link">
+            <div class="contact-link-left">
+              <div class="contact-link-icon" style="font-size:1.1rem;">⌥</div>
+              <div>
+                <div class="contact-link-text">GitHub</div>
+                <div class="contact-link-sub">Wezzie23</div>
+              </div>
+            </div>
+            <span class="contact-link-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-3">
+        <div class="contact-right">
+          <h3>Send a message</h3>
+          <form id="contactForm" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea placeholder="Tell me about your project or opportunity..."></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="submitBtn">Send message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-left">© 2025 Etornam Akpagloh</div>
+  <div class="footer-right">Built with intention.</div>
+</footer>
+
+
+<script src="script.js" defer></script>
 </body>
 </html>
